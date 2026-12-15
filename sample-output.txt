@@ -1,0 +1,45 @@
+Job ad: ads/ad_arabic.txt  (45 words)
+
+  Salary       OK       stated: "الراتب: ٦٠٠٠ جنيه شهريا."
+  Unpaid test  CHECK    unpaid test mentioned: "اختبار بدون"
+  Fee          OK       no fee mentioned
+  Travel       OK       no travel mentioned
+  English      INFO     language asked for: "إنجليزي"
+
+Before you apply, 1 thing to check:
+  - Unpaid test: unpaid test mentioned: "اختبار بدون"
+
+Job ad: ads/ad_fee.txt  (62 words)
+
+  Salary       OK       stated: "Salary: 8,000 EGP per month after the trial month."
+  Unpaid test  OK       no unpaid test mentioned
+  Fee          BAD      a fee is asked for: "Registration fee" - do not pay to apply
+  Travel       CHECK    travel mentioned with no number ("Some travel may be required to our office in Cairo."), ask how often
+  English      INFO     language asked for: "basic English"
+
+Before you apply, 2 things to check:
+  - Fee: a fee is asked for: "Registration fee" - do not pay to apply
+  - Travel: travel mentioned with no number ("Some travel may be required to our office in Cairo."), ask how often
+
+Job ad: ads/ad_good.txt  (92 words)
+
+  Salary       OK       stated: "Pay: 12 USD per hour, paid monthly by bank transfer or Wise."
+  Unpaid test  OK       no unpaid test mentioned
+  Fee          OK       no fee mentioned
+  Travel       OK       no travel mentioned
+  English      INFO     language asked for: "B2"
+
+Nothing to flag. Read it again, then apply.
+
+Job ad: ads/ad_unpaid_test.txt  (64 words)
+
+  Salary       CHECK    salary is mentioned but no number is given
+  Unpaid test  CHECK    unpaid test mentioned: "unpaid test"
+  Fee          OK       no fee mentioned
+  Travel       OK       no travel mentioned
+  English      INFO     language asked for: "intermediate English"
+
+Before you apply, 2 things to check:
+  - Salary: salary is mentioned but no number is given
+  - Unpaid test: unpaid test mentioned: "unpaid test"
+
